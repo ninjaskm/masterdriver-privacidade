@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do MasterDriver</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1a1a1a; line-height: 1.65; margin: 0; padding: 0; background: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7em; line-height: 1.3; margin: 0 0 8px; }
+  h2 { font-size: 1.25em; margin: 2em 0 0.5em; }
+  p, li { font-size: 1em; }
+  .versao { color: #555; margin: 0 0 1.5em; }
+  a { color: #1a5fb4; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95em; }
+  th, td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f2f2f2; }
+  .tabela { overflow-x: auto; }
+  footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid #ddd; color: #555; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Política de Privacidade do MasterDriver</h1>
+<p class="versao"><strong>Versão 1.0 | Última atualização: 19/11/2026</strong></p>
+
+<p>Este texto explica, em linguagem simples, quais dados o aplicativo <strong>MasterDriver</strong> (o "app") e o seu servidor tratam, para que servem, por quanto tempo ficam guardados e como você pode controlá-los. Ele segue a Lei Geral de Proteção de Dados (Lei 13.709/2018, a "LGPD").</p>
+
+<h2>1. Quem somos</h2>
+<p>O controlador dos dados é a pessoa física:</p>
+<ul>
+<li><strong>Nome:</strong> Matheus Cavalcanti Campos</li>
+<li><strong>Contato de privacidade (e do encarregado pelo tratamento de dados):</strong> <a href="mailto:matheuscavalcanti300@gmail.com">matheuscavalcanti300@gmail.com</a></li>
+</ul>
+<p>O MasterDriver é um aplicativo para Android que ajuda motoristas de aplicativo a avaliar se uma corrida compensa.</p>
+
+<h2>2. O resumo</h2>
+<ul>
+<li><strong>Os dados das suas corridas nunca saem do seu aparelho.</strong> Valor, distância, tempo, endereços e histórico de ofertas são processados só no celular. Não os enviamos, não os guardamos e não os compartilhamos.</li>
+<li><strong>As suas configurações também ficam só no aparelho.</strong> Meta de ganhos, rotina de trabalho, tipo de combustível, custos do veículo (como financiamento, aluguel, seguro, manutenção e impostos) e categorias que você atende são guardados no seu celular e não são enviados ao nosso servidor. Se o backup do Android estiver ligado, elas também entram na cópia de segurança do seu próprio aparelho, guardada na sua conta Google: é o backup do seu celular, sob o seu controle, e nós não temos acesso a ele.</li>
+<li>O servidor conhece só a sua <strong>conta</strong> (identificador do Google, e-mail e primeiro nome) e o <strong>estado da sua licença</strong> (teste grátis ou assinatura).</li>
+<li>Não vendemos os seus dados e não os usamos para publicidade.</li>
+<li>Você pode <strong>excluir a sua conta</strong> quando quiser (veja a seção 10).</li>
+</ul>
+
+<h2>3. Quais dados tratamos</h2>
+<div class="tabela">
+<table>
+<thead>
+<tr><th>Dado</th><th>Para que serve</th><th>Por quanto tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Identificador da conta Google (<code>sub</code>), e-mail e <strong>primeiro nome</strong></td><td>Identificar a sua conta e entrar no app</td><td>Enquanto a conta existir</td></tr>
+<tr><td>Estado da licença e datas do teste grátis</td><td>Saber se você pode usar o app (teste de 7 dias ou assinatura)</td><td>Enquanto a conta existir</td></tr>
+<tr><td>Identificador da compra e estado da assinatura</td><td>Confirmar com o Google Play que o pagamento está em dia</td><td>Enquanto a conta existir</td></tr>
+<tr><td>Dados da sessão (tokens de acesso e identificação do aparelho)</td><td>Manter você conectado sem pedir login toda vez</td><td>Enquanto a sessão durar (ela expira com 30 dias sem uso). Depois que ela expira ou é encerrada, os registros codificados (hashes) ficam por até 30 dias, só para detectar roubo de sessão, e então são apagados</td></tr>
+<tr><td>Endereço IP</td><td>Segurança e limite de requisições ao servidor</td><td>30 dias</td></tr>
+<tr><td>Registro de teste grátis já usado (versão codificada do identificador, sem e-mail e sem nome)</td><td>Evitar que o teste grátis seja usado mais de uma vez</td><td>12 meses após a exclusão da conta</td></tr>
+<tr><td>Cópias de segurança (backups) do banco de dados</td><td>Recuperar o serviço em caso de falha</td><td>30 dias</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Sobre pagamentos:</strong> a cobrança é feita pelo Google Play. Nós <strong>não temos acesso</strong> ao número do seu cartão nem a outros dados de pagamento. Se um dia usarmos outra forma de cobrança fora do Google Play, esta política será atualizada antes.</p>
+
+<h2>4. O que não tratamos</h2>
+<ul>
+<li>Não coletamos dados de corridas, ofertas, valores, endereços, localização, contatos, fotos ou mensagens. As capturas de tela feitas para ler as ofertas do Uber e da 99 ficam só na memória do aparelho e não são guardadas nem enviadas (seção 5).</li>
+<li>Não usamos ferramentas de análise de uso (analytics) nem publicidade.</li>
+<li>Não guardamos o seu nome completo, só o primeiro nome.</li>
+</ul>
+
+<h2>5. Como o app lê a tela (serviço de acessibilidade)</h2>
+<p>Para avisar se uma corrida compensa, o app usa o <strong>serviço de acessibilidade do Android</strong> e lê o texto das ofertas exibidas pelos aplicativos de corrida compatíveis. Isso funciona assim:</p>
+<ul>
+<li>A leitura acontece <strong>somente no seu aparelho</strong>.</li>
+<li><strong>Captura de tela (Uber Driver e 99 Motorista, Android 11 ou superior):</strong> os apps de corrida não entregam o card da oferta ao serviço de acessibilidade de forma confiável. Por isso, enquanto uma oferta está aberta, o app tira capturas de tela do que está sendo exibido e reconhece o texto nelas (OCR) no próprio aparelho. As imagens ficam <strong>só na memória</strong>: não são salvas, não são enviadas e são descartadas logo depois da leitura. A captura só é disparada por eventos desses apps (o serviço só recebe eventos do Uber Driver e da 99 Motorista).</li>
+<li>O app <strong>calcula e mostra indicadores</strong> na tela, e a decisão sobre a corrida é sempre sua. Ele <strong>nunca aceita, recusa nem toca em nada</strong> nos apps de corrida.</li>
+<li>As informações lidas <strong>não são enviadas</strong> ao servidor nem a ninguém.</li>
+<li>O serviço de acessibilidade <strong>não faz conexão com a internet</strong>. Ele só consulta, no próprio aparelho, se a sua licença está válida.</li>
+<li>Antes de ativar o serviço, o app mostra um aviso explicando o que é lido e pede o seu consentimento. Você pode desativá-lo a qualquer momento nas configurações de acessibilidade do Android.</li>
+</ul>
+
+<h2>6. Para que usamos os dados e em que base legal</h2>
+<div class="tabela">
+<table>
+<thead>
+<tr><th>Finalidade</th><th>Base legal (LGPD)</th></tr>
+</thead>
+<tbody>
+<tr><td>Criar e manter a sua conta, liberar o teste grátis e a assinatura</td><td>Execução do contrato de uso do app (art. 7º, V)</td></tr>
+<tr><td>Confirmar pagamentos e manter a licença correta</td><td>Execução do contrato (art. 7º, V)</td></tr>
+<tr><td>Segurança, prevenção de fraude e limite de requisições (IP, registro de teste usado)</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+<tr><td>Atender pedidos seus e obrigações legais</td><td>Cumprimento de obrigação legal e exercício de direitos (art. 7º, II e VI)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>7. Com quem compartilhamos</h2>
+<ul>
+<li><strong>Google:</strong> o login usa o "Entrar com o Google" e a cobrança usa o Google Play. O Google trata esses dados conforme as próprias políticas dele.</li>
+<li><strong>Provedor de hospedagem do servidor:</strong> Microsoft Azure (Microsoft), com o servidor hospedado no Brasil, que guarda os dados em nosso nome.</li>
+<li><strong>Autoridades</strong>, quando houver obrigação legal.</li>
+</ul>
+<p>Não vendemos nem alugamos os seus dados.</p>
+
+<h2>8. Transferência internacional</h2>
+<p>O servidor do MasterDriver fica no Brasil, então nós não transferimos os dados da sua conta e da sua licença para fora do país. Os serviços do Google que você usa ao entrar no app e ao pagar (login com o Google e Google Play) seguem as políticas do próprio Google, que pode tratar dados em outros países.</p>
+
+<h2>9. Por quanto tempo guardamos os dados</h2>
+<p>Os prazos estão na tabela da seção 3. Em resumo, guardamos os dados da conta enquanto ela existir e apagamos o restante nos prazos indicados.</p>
+<p><strong>Backups:</strong> as cópias de segurança são guardadas por <strong>30 dias</strong>. Os dados de uma conta excluída podem permanecer nelas até serem renovadas, em até 30 dias. Eles não são usados para nenhuma outra finalidade. Se for preciso restaurar um backup, as exclusões pedidas depois dele serão aplicadas de novo.</p>
+<p><strong>Por que guardamos um registro depois da exclusão:</strong> para evitar que o teste grátis seja repetido, mantemos por 12 meses, depois que você excluir a conta, apenas uma versão codificada do identificador da conta e a data em que o teste terminou. Esse registro não contém e-mail nem nome. Passado o prazo, ele é apagado.</p>
+
+<h2 id="exclusao-de-conta">10. Exclusão de conta</h2>
+<p>Você pode pedir a exclusão da sua conta e dos dados associados a qualquer momento.</p>
+<p><strong>Pelo app:</strong> na tela principal, toque no botão de menu (as três barrinhas no canto superior esquerdo) para abrir a sua conta, entre em <strong>Gerenciar conta</strong> e toque em <strong>Excluir conta</strong>. Confirme a sua identidade com o Google e siga as etapas de confirmação.</p>
+<p><strong>Pela web:</strong> a página de exclusão do MasterDriver (o endereço está na ficha do app no Google Play) pede o login com a mesma conta Google usada no app e segue as mesmas etapas, sem precisar do celular.</p>
+<p><strong>Por e-mail:</strong> envie um e-mail para <a href="mailto:matheuscavalcanti300@gmail.com">matheuscavalcanti300@gmail.com</a> com o assunto "Excluir conta MasterDriver", a partir do e-mail da conta Google usada no app. Respondemos em até 15 dias.</p>
+<p><strong>O que acontece:</strong></p>
+<ul>
+<li>Apagamos o seu e-mail, o primeiro nome, as sessões e os dados da assinatura.</li>
+<li>Mantemos apenas o registro de teste grátis descrito na seção 9, por 12 meses.</li>
+<li>Os backups seguem a regra da seção 9.</li>
+<li><strong>Excluir a conta não cancela a assinatura.</strong> Para parar a cobrança, cancele a assinatura no Google Play.</li>
+<li>Se você voltar a entrar depois de excluir, o teste grátis <strong>não é reiniciado</strong>: você recebe os dias que restavam do teste, ou volta sem teste caso ele já tenha acabado.</li>
+</ul>
+
+<h2>11. Os seus direitos</h2>
+<p>Pela LGPD (art. 18), você pode pedir, a qualquer momento e sem custo:</p>
+<ol>
+<li>confirmação de que tratamos os seus dados;</li>
+<li>acesso aos dados;</li>
+<li>correção de dados incompletos, inexatos ou desatualizados;</li>
+<li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade;</li>
+<li>portabilidade dos dados;</li>
+<li>eliminação dos dados;</li>
+<li>informação sobre com quem compartilhamos os dados;</li>
+<li>informação sobre a possibilidade de não consentir e as consequências;</li>
+<li>revogação do consentimento, quando ele for a base do tratamento;</li>
+<li>oposição a um tratamento feito com base em outra hipótese legal, se houver descumprimento da lei.</li>
+</ol>
+<p>Para exercer qualquer direito, escreva para <a href="mailto:matheuscavalcanti300@gmail.com">matheuscavalcanti300@gmail.com</a>. Respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+<h2>12. Segurança</h2>
+<p>Usamos conexão criptografada (HTTPS), guardamos só o resumo codificado das senhas de sessão, mantemos os segredos do servidor fora do código e restringimos o acesso aos dados. Nenhum sistema é perfeito. Se houver um incidente de segurança que possa causar risco relevante a você, comunicaremos você e a ANPD, conforme a lei.</p>
+<p><strong>Pequeno porte:</strong> o MasterDriver é operado por um agente de tratamento de pequeno porte. Por isso, adotamos a forma simplificada do registro das operações de tratamento prevista na Resolução CD/ANPD nº 2/2022, mantendo o compromisso com a transparência e a segurança dos dados.</p>
+
+<h2>13. Crianças e adolescentes</h2>
+<p>O app é destinado a motoristas e não é voltado a menores de 18 anos.</p>
+
+<h2>14. Mudanças nesta política</h2>
+<p>Podemos atualizar este texto. A data e a versão no topo mostram a última mudança. Se a mudança for relevante, avisaremos no app antes de ela valer.</p>
+
+<h2>15. Contato</h2>
+<p>Dúvidas, pedidos e reclamações sobre privacidade: <a href="mailto:matheuscavalcanti300@gmail.com">matheuscavalcanti300@gmail.com</a>.</p>
+
+<footer>MasterDriver · Política de Privacidade · Versão 1.0 — 19/11/2026</footer>
+</main>
+</body>
+</html>
